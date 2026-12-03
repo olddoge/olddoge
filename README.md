@@ -44,9 +44,7 @@ I'm a software developer passionate about backend engineering, Linux infrastruct
 ## GitHub Analytics
 
 <div align="center">
-  <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=olddoge&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" />
-  <img width="40%" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=olddoge&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" />
-  <img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=olddoge&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" />
+  <img width="100%" alt="3D Contribution Calendar" src="./profile-3d-contrib/profile-night-view.svg" />
 </div>
 
 <div align="center">
